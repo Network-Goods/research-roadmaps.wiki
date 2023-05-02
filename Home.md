@@ -8,7 +8,7 @@ We want to bring the open source mindset to research roadmapping: promote immedi
 
 Our goal is to create a portfolio of actionable roadmaps to support the creation of well-informed investment theses, stimulate Hypercert deployment and make research bets: a true map to align research efforts, and to identify and incentivize research pathways that are not sponsored by national agencies and traditional grant makers.
 
-Research Roadmapping will create value for the PLN by highlighting new-value research directions, identifying researchers and funders relevant to these opportunities, and filling in the blanks on dependency graphs and product roadmaps, maximizing the amount of impact from a dollar invested in research and creating economic return in the long-term.
+Research Roadmapping will create value for the network by highlighting new-value research directions, identifying researchers and funders relevant to these opportunities, and filling in the blanks on dependency graphs and product roadmaps, maximizing the amount of societal impact from a dollar invested in research and creating economic returnin the long-term.
 
 
 ***
